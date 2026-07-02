@@ -59,7 +59,7 @@ const SociosPage: React.FC = () => {
       descricao: "",
       especializacoes: [],
       formacao: [],
-      imagem: "https://imgur.com/dPTGEAq.png"
+      imagem: "/socios/Claudine.webp"
     },
     {
       nome: "Daniela Pointevin",
