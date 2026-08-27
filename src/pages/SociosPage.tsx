@@ -31,7 +31,7 @@ const SociosPage: React.FC = () => {
     },
     {
       nome: "Marco Ronconi",
-      cargo: "CEO/CFO",
+      cargo: "CFO",
       descricao: "",
       especializacoes: [],
       formacao: [],
@@ -168,7 +168,7 @@ const SociosPage: React.FC = () => {
     },
     {
       nome: "Fernanda Lima",
-      cargo: "Secretária",
+      cargo: "Secretária Executiva",
       descricao: "",
       especializacoes: [],
       formacao: [],
