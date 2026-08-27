@@ -62,14 +62,6 @@ const SociosPage: React.FC = () => {
       imagem: "/socios/Claudine.webp"
     },
     {
-      nome: "Daniela Pointevin",
-      cargo: "Visual Marketing Lead",
-      descricao: "",
-      especializacoes: [],
-      formacao: [],
-      imagem: "/socios/daniela-pov.webp"
-    },
-    {
       nome: "Rodrigo Zanettini",
       cargo: "Conselheiro",
       descricao: "",
@@ -87,7 +79,7 @@ const SociosPage: React.FC = () => {
       imagem: "https://imgur.com/wXgcX07.png"
     },
     {
-      nome: "Felipe Bernandoni",
+      nome: "Felipe Bernardoni",
       cargo: "Head Contábil e Financeiro",
       descricao: "",
       especializacoes: [],
