@@ -15,7 +15,7 @@ const ContactInfo: React.FC = () => {
             <h3 className="font-medium">Endereços</h3>
             <div className="text-chimelo-silver mt-1">
               <p className="mb-1">📍 Porto Alegre:</p>
-              <p className="mb-3">R. Carlos Huber, 110 - Três Figueiras<br />Porto Alegre - RS, 91330-150</p>
+              <p className="mb-3">HOM Nilo Business<br />Av. Dr. Nilo Peçanha, nº 3245, sala 508<br />Chácara das Pedras | Porto Alegre - RS<br />CEP: 90470-000</p>
               
               <p className="mb-1">📍 Caxias do Sul:</p>
               <p className="mb-3">Rua Coronel Flores 810 - Sala 100 - Moinho da Estação<br />Bairro São Pelegrino - Caxias do Sul - RS</p>

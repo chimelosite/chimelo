@@ -72,7 +72,7 @@ const Footer: React.FC = () => {
                   <MapPin size={18} className="mr-2 mt-1 text-chimelo-silver" />
                   <div className="text-sm">
                     <p className="mb-1 font-medium text-white">📍 Porto Alegre:</p>
-                    <p className="mb-3 text-white">R. Carlos Huber, 110 - Três Figueiras<br />Porto Alegre - RS, 91330-150</p>
+                    <p className="mb-3 text-white">HOM Nilo Business<br />Av. Dr. Nilo Peçanha, nº 3245, sala 508<br />Chácara das Pedras | Porto Alegre - RS<br />CEP: 90470-000</p>
                     
                     <p className="mb-1 font-medium text-white">📍 Caxias do Sul:</p>
                     <p className="text-white">Rua Coronel Flores 810 - Sala 100 - Moinho da Estação<br />Bairro São Pelegrino - Caxias do Sul - RS</p>
@@ -87,7 +87,7 @@ const Footer: React.FC = () => {
         <div className="hidden md:flex items-center justify-center space-x-8 mt-6 mb-4 text-base">
           <div className="flex items-center text-white">
             <MapPin size={16} className="mr-2 text-chimelo-silver" />
-            <span><strong>Porto Alegre:</strong> R. Carlos Huber, 110 - Três Figueiras</span>
+            <span><strong>Porto Alegre:</strong> Av. Dr. Nilo Peçanha, 3245, sala 508 - Chácara das Pedras</span>
           </div>
           <div className="flex items-center text-white">
             <MapPin size={16} className="mr-2 text-chimelo-silver" />

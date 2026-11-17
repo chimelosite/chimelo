@@ -54,14 +54,6 @@ const SociosPage: React.FC = () => {
 //      imagem: "https://imgur.com/Niry2yb.png"
 //    },  
     {
-      nome: "Claudine Rotta",
-      cargo: "Head Comercial",
-      descricao: "",
-      especializacoes: [],
-      formacao: [],
-      imagem: "/socios/Claudine.webp"
-    },
-    {
       nome: "Rodrigo Zanettini",
       cargo: "Conselheiro",
       descricao: "",
