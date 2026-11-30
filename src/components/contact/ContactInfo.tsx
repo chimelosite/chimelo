@@ -17,8 +17,8 @@ const ContactInfo: React.FC = () => {
               <p className="mb-1">📍 Porto Alegre:</p>
               <p className="mb-3">HOM Nilo Business<br />Av. Dr. Nilo Peçanha, nº 3245, sala 508<br />Chácara das Pedras | Porto Alegre - RS<br />CEP: 90470-000</p>
               
-              <p className="mb-1">📍 Caxias do Sul:</p>
-              <p className="mb-3">Rua Coronel Flores 810 - Sala 100 - Moinho da Estação<br />Bairro São Pelegrino - Caxias do Sul - RS</p>
+              <p className="mb-1">📍 Itajaí:</p>
+              <p className="mb-3">Edifício Riviera Concept<br />Rua Osvaldo Reis, nº 3385, sala 1005<br />Praia Brava | Itajaí - SC</p>
              </div>
           </div>
         </div>

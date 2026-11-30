@@ -74,8 +74,8 @@ const Footer: React.FC = () => {
                     <p className="mb-1 font-medium text-white">📍 Porto Alegre:</p>
                     <p className="mb-3 text-white">HOM Nilo Business<br />Av. Dr. Nilo Peçanha, nº 3245, sala 508<br />Chácara das Pedras | Porto Alegre - RS<br />CEP: 90470-000</p>
                     
-                    <p className="mb-1 font-medium text-white">📍 Caxias do Sul:</p>
-                    <p className="text-white">Rua Coronel Flores 810 - Sala 100 - Moinho da Estação<br />Bairro São Pelegrino - Caxias do Sul - RS</p>
+                    <p className="mb-1 font-medium text-white">📍 Itajaí:</p>
+                    <p className="text-white">Edifício Riviera Concept<br />Rua Osvaldo Reis, nº 3385, sala 1005<br />Praia Brava | Itajaí - SC</p>
                   </div>
                 </div>
               </div>
@@ -91,7 +91,7 @@ const Footer: React.FC = () => {
           </div>
           <div className="flex items-center text-white">
             <MapPin size={16} className="mr-2 text-chimelo-silver" />
-            <span><strong>Caxias do Sul:</strong> Rua Coronel Flores 810 - Sala 100</span>
+            <span><strong>Itajaí:</strong> Rua Osvaldo Reis, 3385, sala 1005 - Praia Brava</span>
           </div>
         </div>
         
