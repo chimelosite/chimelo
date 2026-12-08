@@ -1,31 +1,31 @@
 
 import React from "react";
-import { ArrowRight, FileText, Users, Briefcase } from "lucide-react";
+import { ArrowRight, FileText, Users, Award } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
 const NoticiasSection: React.FC = () => {
   const destaqueCards = [
     {
-      id: "publicacoes",
-      titulo: "Publicações",
-      resumo: "Artigos especializados, análises jurídicas e comentários sobre legislação empresarial e recuperação judicial.",
-      icone: FileText,
-      link: "/destaques?section=publicacoes"
-    },
-    {
-      id: "associacoes", 
+      id: "associacoes",
       titulo: "Associações",
-      resumo: "Parcerias estratégicas e participação ativa em organizações do setor jurídico e empresarial.",
+      resumo: "Participação ativa em renomados institutos e organizações de Direito Empresarial, Recuperação Judicial, Insolvência e Gestão de Crises.",
       icone: Users,
       link: "/destaques?section=associacoes"
     },
     {
-      id: "cases",
-      titulo: "Cases",
-      resumo: "Cases de sucesso em recuperação judicial, reestruturação empresarial e precedentes jurisprudenciais.",
-      icone: Briefcase,
-      link: "/destaques?section=cases"
+      id: "publicacoes",
+      titulo: "Publicações",
+      resumo: "Coautoria em relevantes publicações jurídicas na área do Direito Empresarial e da Recuperação Judicial.",
+      icone: FileText,
+      link: "/destaques?section=publicacoes"
+    },
+    {
+      id: "reconhecimentos",
+      titulo: "Reconhecimentos",
+      resumo: "Reconhecimento de Gabriele Chimelo pela Análise Advocacia 500 entre os advogados mais admirados do Brasil.",
+      icone: Award,
+      link: "/destaques?section=reconhecimentos"
     }
   ];
 
@@ -35,8 +35,8 @@ const NoticiasSection: React.FC = () => {
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Destaques</h2>
           <p className="text-chimelo-silver text-lg max-w-2xl mx-auto">
-            Conheça nosso trabalho através de publicações especializadas, 
-            parcerias estratégicas e cases de sucesso que transformaram o cenário jurídico empresarial
+            Conheça nossa atuação institucional, nossas publicações especializadas
+            e os reconhecimentos que marcam a trajetória do escritório
           </p>
         </div>
         
