@@ -145,15 +145,13 @@ const NoticiasPage: React.FC = () => {
         }} />
         
         <div className="relative">
-          {/* Header Content with 4cm from top adjustment */}
+          {/* Espaço reservado para o header fixo */}
           <div style={{
             marginTop: '150px'
-          }} className="sm:py-16 md:py-20 lg:py-[55px] py-[68px]">
-            
-          </div>
+          }} />
 
           {/* Associações */}
-          <section id="associacoes" className="chimelo-section">
+          <section id="associacoes" className="py-8 sm:py-12">
             <div className="chimelo-container px-4">
               <div className="max-w-4xl mx-auto text-center mb-8 sm:mb-12">
                 <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6">Associações</h2>
@@ -173,7 +171,7 @@ const NoticiasPage: React.FC = () => {
                         <img src={associacao.imagem} alt={associacao.nome} className="max-w-full max-h-full object-contain filter grayscale-[20%] transition-all duration-300 hover:grayscale-0" loading="lazy" />
                       </div>
                       <div className="associacao-nome">
-                        <h4 className="text-xs lg:text-sm font-semibold text-gray-800 leading-tight line-clamp-2">
+                        <h4 className="text-sm lg:text-base font-bold text-chimelo-black leading-tight line-clamp-2">
                           {associacao.nome}
                         </h4>
                       </div>
@@ -185,7 +183,7 @@ const NoticiasPage: React.FC = () => {
           </section>
 
           {/* Publicações */}
-          <section id="publicacoes" className="chimelo-section">
+          <section id="publicacoes" className="py-8 sm:py-12">
             <div className="chimelo-container px-4">
               <div className="max-w-4xl mx-auto text-center mb-8 sm:mb-12">
                 <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6">Publicações</h2>
@@ -215,7 +213,7 @@ const NoticiasPage: React.FC = () => {
           </section>
 
           {/* Reconhecimentos */}
-          <section id="reconhecimentos" className="chimelo-section pb-16 sm:pb-20 lg:pb-24">
+          <section id="reconhecimentos" className="pt-8 sm:pt-12 pb-16 sm:pb-20 lg:pb-24">
             <div className="chimelo-container px-4">
               <div className="max-w-5xl mx-auto text-center mb-8 sm:mb-12">
                 <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6">Reconhecimentos</h2>
