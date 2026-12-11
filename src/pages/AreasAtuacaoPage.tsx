@@ -1,16 +1,11 @@
-import React, { useState, useRef, useEffect } from "react";
+import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { Button } from "@/components/ui/button";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-import PageHero from "@/components/PageHero";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { Tractor, Building, Store, Factory, Bot, Briefcase, FileText, ArrowsUpFromLine, Search, Calculator, ArrowUp, ArrowRight, ArrowDown, Pill, MapPin, CircuitBoard, Truck, Milk, Apple, Bus, Plane, Wrench, ShoppingCart, Shirt, Zap, Heart, Home, Users, Percent, RefreshCw, Handshake, FileMinus, Code } from "lucide-react";
+import { Home, Users, Briefcase, Search, Percent, RefreshCw, Handshake, FileMinus, Code, ArrowUp } from "lucide-react";
 
 const AreasAtuacaoPage: React.FC = () => {
-  const [activeSection, setActiveSection] = useState<string | null>(null);
-  const setoresRef = useRef<HTMLDivElement>(null);
-  const especialidadesRef = useRef<HTMLDivElement>(null);
   
   // Scroll to top when component mounts
   useEffect(() => {
@@ -24,104 +19,6 @@ const AreasAtuacaoPage: React.FC = () => {
     });
   };
   
-  const scrollToSection = (ref: React.RefObject<HTMLDivElement>) => {
-    if (ref.current) {
-      ref.current.scrollIntoView({
-        behavior: 'smooth'
-      });
-    }
-  };
-
-  // Dados para os Setores de Atuação
-  const setores = [{
-    icon: <Tractor className="h-6 w-6 text-chimelo-black" />,
-    title: "Agronegócio e Produção Rural",
-    description: "Atuação em reestruturações, gestão de passivos, governança e negociações estratégicas em operações rurais e cadeias produtivas do agronegócio."
-  }, {
-    icon: <Tractor className="h-6 w-6 text-chimelo-black" />,
-    title: "Implementos Agrícolas",
-    description: "Assessoria em contratos, fusões, auditorias e recuperação de empresas do setor de maquinário e soluções agrícolas."
-  }, {
-    icon: <Bus className="h-6 w-6 text-chimelo-black" />,
-    title: "Concessionárias de Veículos",
-    description: "Gestão de demandas societárias, trabalhistas coletivas e recuperação de passivos, além de operações de M&A e governança."
-  }, {
-    icon: <Wrench className="h-6 w-6 text-chimelo-black" />,
-    title: "Componentes Automotivos",
-    description: "Atuação em reestruturação, inteligência tributária e gestão de contratos e recuperações em cadeia automotiva e fornecimento industrial."
-  }, {
-    icon: <Zap className="h-6 w-6 text-chimelo-black" />,
-    title: "Telefonia e Telecomunicações",
-    description: "Due diligence, recuperação judicial e gestão de passivos em contratos públicos e operações com grandes volumes de ativos e passivos."
-  }, {
-    icon: <Bot className="h-6 w-6 text-chimelo-black" />,
-    title: "Indústria Calçadista",
-    description: "Reestruturação financeira, auditorias, gestão trabalhista coletiva e estratégias de recuperação extrajudicial para indústrias calçadistas."
-  }, {
-    icon: <Truck className="h-6 w-6 text-chimelo-black" />,
-    title: "Indústria Fumageira Exportadora",
-    description: "Gestão societária, auditoria fiscal, reestruturação de contratos e operações internacionais no setor de exportação agrícola."
-  }, {
-    icon: <Truck className="h-6 w-6 text-chimelo-black" />,
-    title: "Logística e Transporte Rodoviário",
-    description: "Atuação em recuperação de ativos, renegociação de dívidas, inteligência tributária e estruturação societária de empresas de transporte."
-  }, {
-    icon: <Milk className="h-6 w-6 text-chimelo-black" />,
-    title: "Indústria de Laticínios",
-    description: "Due diligence, M&A, reestruturação societária e recuperação judicial para indústrias de alimentos e produtos perecíveis."
-  }, {
-    icon: <Apple className="h-6 w-6 text-chimelo-black" />,
-    title: "Indústria Alimentícia",
-    description: "Assessoria em governança corporativa, contratos, recuperação de empresas e auditorias fiscais e contábeis."
-  }, {
-    icon: <Building className="h-6 w-6 text-chimelo-black" />,
-    title: "Construção Civil e Fundações",
-    description: "Gestão de contratos, governança de sociedades, recuperação judicial e reestruturação tributária de construtoras e empreiteiras."
-  }, {
-    icon: <Bus className="h-6 w-6 text-chimelo-black" />,
-    title: "Fabricação de Ônibus e Borrachas",
-    description: "Atuação em operações de M&A, auditorias e reestruturação empresarial em cadeias industriais automotivas e de insumos."
-  }, {
-    icon: <Plane className="h-6 w-6 text-chimelo-black" />,
-    title: "Companhias Aéreas Regionais",
-    description: "Assessoria em governança, contratos públicos, recuperação judicial e reestruturação de passivos para companhias aéreas."
-  }, {
-    icon: <Wrench className="h-6 w-6 text-chimelo-black" />,
-    title: "Engenharia e Tecnologia Automotiva",
-    description: "Due diligence, contratos e estruturação societária em empresas de engenharia aplicada à indústria automotiva."
-  }, {
-    icon: <ShoppingCart className="h-6 w-6 text-chimelo-black" />,
-    title: "Redes Varejistas (Alimentação, Informática)",
-    description: "Gestão de contratos, auditorias tributárias e reestruturação de operações comerciais e societárias."
-  }, {
-    icon: <Pill className="h-6 w-6 text-chimelo-black" />,
-    title: "Indústria Farmacêutica e Distribuição de Alimentos",
-    description: "Atuação em governança, auditorias, reestruturação societária e gestão de passivos setoriais."
-  }, {
-    icon: <Shirt className="h-6 w-6 text-chimelo-black" />,
-    title: "Indústria Têxtil",
-    description: "Gestão de passivos trabalhistas, recuperação extrajudicial e estruturação societária de indústrias têxteis."
-  }, {
-    icon: <MapPin className="h-6 w-6 text-chimelo-black" />,
-    title: "Infraestrutura Rodoviária",
-    description: "Assessoria em contratos públicos, reestruturação de concessões e gestão de litígios estratégicos."
-  }, {
-    icon: <CircuitBoard className="h-6 w-6 text-chimelo-black" />,
-    title: "Tecnologia da Informação",
-    description: "Governança corporativa, contratos internacionais e estruturação societária para empresas de tecnologia e serviços."
-  }, {
-    icon: <Zap className="h-6 w-6 text-chimelo-black" />,
-    title: "Energia e Setor de Seguros",
-    description: "Atuação estratégica em gestão de contratos, recuperação de créditos e estruturação tributária."
-  }, {
-    icon: <Heart className="h-6 w-6 text-chimelo-black" />,
-    title: "Saúde e Instituições Hospitalares",
-    description: "Due diligence, reestruturação de contratos, gestão de passivos trabalhistas e societários."
-  }, {
-    icon: <Bus className="h-6 w-6 text-chimelo-black" />,
-    title: "Transporte Coletivo",
-    description: "Recuperação judicial, gestão de contratos públicos e renegociação de passivos em empresas de transporte urbano e rodoviário."
-  }];
 
   // Dados para os Produtos e Especialidades
   const especialidades = [{
@@ -206,38 +103,8 @@ const AreasAtuacaoPage: React.FC = () => {
         {/* Área de Conteúdo Principal - Layout com duas colunas */}
         <section className="chimelo-section bg-gray-50">
           <div className="chimelo-container">
-            {/* Setores de Atuação */}
-            <div ref={setoresRef} className="mb-16">
-              <h2 className="text-2xl md:text-3xl font-bold mb-2 my-0 py-0">Setores de Atuação</h2>
-              <p className="text-chimelo-silver mb-10 max-w-3xl">
-                Nosso escritório possui expertise em diversos setores econômicos, permitindo uma atuação especializada nas particularidades de cada indústria.
-              </p>
-              
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4">
-                {setores.map((setor, index) => (
-                  <div key={index} className="bg-white border border-gray-100 rounded-lg shadow-sm hover:shadow-md transition-shadow">
-                    <Accordion type="single" collapsible className="w-full">
-                      <AccordionItem value={`setor-${index}`} className="border-0">
-                        <AccordionTrigger className="px-4 py-3 hover:no-underline">
-                          <div className="flex items-center">
-                            <div className="p-2 rounded-full bg-gray-50 mr-3">
-                              {setor.icon}
-                            </div>
-                            <h3 className="text-base font-normal text-chimelo-black text-left">{setor.title}</h3>
-                          </div>
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-4 pt-0">
-                          <p className="text-chimelo-silver text-sm">{setor.description}</p>
-                        </AccordionContent>
-                      </AccordionItem>
-                    </Accordion>
-                  </div>
-                ))}
-              </div>
-            </div>
-            
             {/* Produtos e Especialidades */}
-            <div ref={especialidadesRef}>
+            <div>
               <h2 className="text-2xl md:text-3xl font-bold mb-2">Produtos e Especialidades</h2>
               <p className="text-chimelo-silver mb-10 max-w-3xl">
                 Conheça nossos serviços jurídicos especializados e soluções estratégicas para os mais diversos desafios empresariais.
@@ -273,22 +140,6 @@ const AreasAtuacaoPage: React.FC = () => {
       
       {/* Floating Navigation */}
       <div className="fixed bottom-8 right-8 z-10 flex flex-col gap-3">
-        <button 
-          onClick={() => scrollToSection(setoresRef)} 
-          className="p-3 bg-white text-chimelo-black rounded-full shadow-lg hover:bg-gray-100 transition-colors" 
-          aria-label="Ir para Setores de Atuação"
-        >
-          <ArrowsUpFromLine className="h-5 w-5" />
-        </button>
-        
-        <button 
-          onClick={() => scrollToSection(especialidadesRef)} 
-          className="p-3 bg-white text-chimelo-black rounded-full shadow-lg hover:bg-gray-100 transition-colors" 
-          aria-label="Ir para Especialidades"
-        >
-          <ArrowDown className="h-5 w-5" />
-        </button>
-        
         <button 
           onClick={scrollToTop} 
           className="p-3 bg-white text-chimelo-black rounded-full shadow-lg hover:bg-gray-100 transition-colors" 
